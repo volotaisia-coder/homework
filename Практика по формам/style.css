@@ -1,0 +1,87 @@
+.form {
+  display: inline-block;
+  font-family:
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto;
+}
+
+fieldset {
+  border-radius: 10px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 0px;
+  font-weight: 700;
+  margin-right: 100px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.fifa {
+  border: none;
+  margin: 0px;
+  padding-left: 1px;
+  padding-right: 50px;
+  font-weight: 600;
+}
+
+.heh {
+  font-weight: 600;
+}
+
+.heh-one {
+  display: block;
+  max-width: 200px;
+  resize: vertical;
+  margin: 5px 0px 0px;
+  border-radius: 5px;
+  padding-right: 50px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+}
+
+.fifa-one {
+  border: none;
+  padding: 0px 12px 12px 0px;
+}
+
+.tit {
+  color: #814;
+}
+
+.fifa-tre {
+  border: none;
+  margin: 0px;
+  padding-left: 1px;
+  padding-right: 50px;
+  font-weight: none;
+}
+
+.heh-to {
+  display: block;
+  max-width: 200px;
+  resize: vertical;
+  margin: 5px 0px 0px;
+  border-radius: 5px;
+  cursor: pointer;
+  padding-right: 50px;
+  padding-left: 10px;
+  max-height: 150px;
+}
+
+#jes-one {
+  cursor: pointer;
+}
+
+#jes-to {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+  padding-left: 15px;
+  padding-right: 15px;
+  color: darkred;
+}
